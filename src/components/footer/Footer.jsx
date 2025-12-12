@@ -26,7 +26,7 @@ const Footer = () => {
           <h4 className={styles.heading}>Contato</h4>
           <div className={styles.contactInfo}>
             <p><MdEmail className={styles.contactIcon} /> contatoAndrews@VaiNaWeb.com</p>
-            <p><MdLocalPhone className={styles.contactIcon} /> (11) 99999-9999</p>
+            <p><MdLocalPhone className={styles.contactIcon} /> (21) 99999-9999</p>
             <p><MdLocationOn className={styles.contactIcon} /> Rio de Janeiro, Brasil</p>
           </div>
         </div>
