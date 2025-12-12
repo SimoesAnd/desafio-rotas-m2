@@ -1,0 +1,246 @@
+$color-green-dark: #1b4b3c; // Verde escuro da Missão/Rodapé
+$color-green-primary: #046a38; // Verde para botões/links
+$color-white: #ffffff;
+$color-text: #333333;
+$color-gray-tag: #eeeeee;
+
+/* --- SEÇÃO HERO --- */
+.heroSection {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 50px 100px 50px; 
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  background-color: $color-white; 
+}
+
+.heroContent {
+  flex: 1;
+  max-width: 50%;
+}
+
+.tag {
+  color: $color-text; 
+  font-weight: 500;
+  margin-bottom: 30px;
+  border: 1px solid #cccccc; 
+  display: inline-flex; 
+  align-items: center;
+  padding: 8px 15px; 
+  border-radius: 20px;
+  background-color: $color-gray-tag; 
+  
+  span {
+    font-size: 1.1em;
+    margin-right: 8px;
+  }
+}
+
+.heroContent h1 {
+  font-size: 3.8em;
+  margin: 0 0 20px 0;
+  line-height: 1; 
+  font-weight: 800;
+  color: $color-text;
+}
+
+.description {
+  font-size: 1.1em;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.primaryButton {
+  background-color: $color-green-primary;
+  color: $color-white;
+  padding: 14px 30px; 
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.secondaryButton {
+  background-color: $color-white;
+  color: $color-text;
+  border: 1px solid $color-green-primary; 
+  padding: 14px 30px; 
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.heroImage {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-top: 0;
+}
+
+.doctorImage {
+  width: 100%;
+  height: 500px; 
+  object-fit: cover; 
+  border-radius: 8px; 
+}
+
+
+/* --- SEÇÃO MISSÃO --- */
+.missionSection {
+  background-color: $color-green-dark; 
+  color: $color-white;
+  padding: 80px 50px; 
+  text-align: left; // <<< CORREÇÃO: Alinha TÍTULOS à esquerda
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.missionSection h2 {
+  font-size: 2.5em; 
+  margin-bottom: 5px; 
+}
+
+.missionTagline {
+  font-size: 1.2em;
+  margin-bottom: 50px;
+}
+
+.pillarsContainer {
+  display: flex;
+  justify-content: center; // <<< CORREÇÃO: Centraliza CARDS
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pillar {
+  background-color: lighten($color-green-dark, 10%);
+  padding: 30px;
+  border-radius: 8px;
+  flex: 1;
+  max-width: 300px; 
+  text-align: left;
+  
+  h3 {
+    margin-top: 0;
+    font-size: 1.3em;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  p {
+    font-size: 0.95em;
+    color: #f0f0f0;
+  }
+}
+
+/* --- SEÇÃO IMPACTO (Números) --- */
+.impactSection {
+  padding: 80px 50px; 
+  text-align: left; // <<< CORREÇÃO: Alinha TÍTULOS à esquerda
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: $color-white; 
+}
+
+.impactSection h2 {
+  font-size: 2.5em;
+  margin-bottom: 5px;
+}
+
+.impactTagline {
+  font-size: 1.2em;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.statsContainer {
+  display: flex;
+  justify-content: center; // <<< CORREÇÃO: Centraliza CARDS
+  gap: 20px;
+}
+
+.statBox {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 35px 20px; 
+  flex: 1;
+  min-width: 180px;
+  background-color: #fcfcfc;
+}
+
+.statNumber {
+  font-size: 2.8em;
+  font-weight: 700;
+  color: $color-green-primary; 
+  margin-bottom: 5px;
+}
+
+.statLabel {
+  font-size: 1em;
+  color: #555;
+}
+
+/* --- MEDIA QUERIES --- */
+
+// Tablet (Max 992px)
+@media (max-width: 992px) {
+  .heroSection {
+    flex-direction: column;
+    padding: 60px 30px;
+    gap: 40px;
+  }
+
+  .heroContent {
+    max-width: 100%;
+  }
+
+  .heroContent h1 {
+    font-size: 3em;
+  }
+
+  .doctorImage {
+    height: 350px;
+  }
+
+  .pillarsContainer, .statsContainer {
+    flex-wrap: wrap; 
+    justify-content: space-around;
+  }
+
+  .pillar, .statBox {
+    flex: 1 1 45%;
+    max-width: 48%;
+  }
+
+  .missionSection, .impactSection {
+    padding: 60px 30px;
+  }
+}
+
+// Celulares (Max 600px)
+@media (max-width: 600px) {
+  .heroSection, .missionSection, .impactSection {
+    padding: 40px 20px;
+  }
+
+  .heroContent h1 {
+    font-size: 2.2em;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .pillar, .statBox {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  
+  .missionSection h2, .impactSection h2 {
+    font-size: 2em;
+  }
+}

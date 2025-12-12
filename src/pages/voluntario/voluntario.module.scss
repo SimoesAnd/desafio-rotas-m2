@@ -1,0 +1,227 @@
+/* Definição de Cores, usando as mesmas do Home.module.scss para consistência */
+$color-green-dark: #004d40;
+$color-green-primary: #008000;
+$color-white: #ffffff;
+
+.voluntarioPage {
+  padding-bottom: 50px; 
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+/* --- SEÇÃO DE INTRODUÇÃO E BENEFÍCIOS --- */
+.introSection {
+  text-align: center;
+  padding: 40px 0 60px 0;
+  
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+  }
+  
+  .tagline {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 40px;
+  }
+}
+
+.benefitsContainer {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.benefitBox {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 30px;
+  background-color: $color-white;
+  // Sombra leve conforme o design
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+  h3 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+  }
+
+  p {
+    color: #555;
+  }
+
+  a {
+    color: $color-green-primary;
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+
+/* --- SEÇÃO DE INSCRIÇÃO (FORMULÁRIO) --- */
+.formSection {
+  background-color: $color-green-dark;
+  padding: 60px 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.formCard {
+  background-color: $color-green-dark;
+  max-width: 1000px;
+  width: 100%;
+  color: $color-white;
+  
+  h2 {
+    font-size: 1.8em;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.subTitle {
+    font-weight: normal;
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+.fieldRow {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  
+  input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+  }
+}
+
+textarea {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1em;
+  resize: vertical;
+  margin-bottom: 30px;
+}
+
+.contactInfo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.submitButton {
+  background-color: $color-green-primary;
+  color: $color-white;
+  padding: 15px 30px;
+  font-size: 1em;
+  align-self: center; // Centraliza o botão
+  border-radius: 4px;
+  border: none;
+  transition: background-color 0.3s;
+  
+  &:hover {
+    background-color: darken($color-green-primary, 10%);
+  }
+}
+/* --- NOVOS ESTILOS PARA A MENSAGEM DE SUCESSO --- */
+
+.successBox {
+  // Garante que o fundo verde da .formSection fique visível
+  max-width: 900px; 
+  width: 100%;
+  padding: 100px 50px; 
+  text-align: center;
+  color: $color-white; // Branco
+  font-size: 1.1em;
+
+  p {
+    margin-top: 20px;
+    line-height: 1.5;
+  }
+}
+
+.checkIcon {
+  // Estilo para o ícone de check circular (se usar um SVG/CSS)
+  // No caso de usar o emoji (como no código), ajustamos o tamanho
+  span {
+    font-size: 5em; 
+    display: inline-block; 
+    // Para usar um ícone SVG ou customizado, você ajustaria o background ou content aqui.
+    // Usando o emoji (✅), o estilo é simples.
+  }
+}
+/* --- MEDIA QUERIES --- */
+
+// Tablet (Max 992px)
+@media (max-width: 992px) {
+  .container {
+    padding: 0 30px;
+  }
+
+  .benefitsContainer {
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .benefitBox {
+    flex: 1 1 45%; // 2 por linha
+    max-width: 48%;
+  }
+  
+  .formSection {
+    padding: 60px 30px;
+  }
+
+  .formCard h2 {
+    font-size: 1.5em;
+  }
+}
+
+// Celulares (Max 600px)
+@media (max-width: 600px) {
+  .introSection {
+    padding: 30px 20px 40px 20px;
+  }
+
+  .benefitsContainer {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .benefitBox {
+    flex: 1 1 100%; // 1 por linha
+    max-width: 100%;
+  }
+  
+  .formSection {
+    padding: 40px 20px;
+  }
+
+  .fieldRow {
+    flex-direction: column; // Campos de formulário empilham
+    gap: 0;
+  }
+
+  .fieldRow input {
+    margin-bottom: 20px; // Adiciona espaço entre campos empilhados
+  }
+}

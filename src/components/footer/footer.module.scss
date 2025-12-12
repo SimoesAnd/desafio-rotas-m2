@@ -1,0 +1,151 @@
+$color-green-primary: #38a169; // Verde principal
+$color-black-footer: #1a1a1a; // Preto do rodapé
+$color-white: #ffffff;
+
+.footer {
+  background-color: $color-black-footer;
+  color: $color-white;
+  padding: 40px 50px 20px 50px; // Padding consistente com o layout
+  font-size: 0.9em;
+  border-top: 5px solid $color-green-primary; // Linha verde sutil acima, se houver
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px; // Espaçamento entre colunas
+  padding: 0 50px; // Padding lateral (interno ao container)
+}
+
+.col {
+  flex: 1 1 200px; // Permite que as colunas cresçam/diminuam
+}
+
+.logoCol {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.heading {
+  margin: 0 0 15px 0;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+.logoBlock {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+
+  .icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+    background-color: $color-green-primary;
+    border-radius: 5px;
+    // Opcional: Adicionar ícone de coração aqui, se estiver usando um SVG ou fonte de ícones.
+    // Usaremos um emoji no JSX, mas o background/borda é estilizado aqui.
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .title {
+    font-size: 1.2em;
+    font-weight: 700;
+  }
+}
+
+.description {
+  font-size: 0.85em;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+.contactInfo p {
+  margin-bottom: 5px;
+  font-size: 0.9em;
+}
+
+.socialList {
+  list-style: none;
+  padding: 0;
+  li {
+    margin-bottom: 5px;
+  }
+}
+
+.link {
+  color: $color-white;
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.copyright {
+  width: 100%;
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #333;
+  p {
+    margin: 0;
+    font-size: 0.8em;
+    color: #999;
+  }
+}
+.contactInfo p {
+  margin-bottom: 5px;
+  font-size: 0.9em;
+  display: flex; // Permite alinhamento do ícone
+  align-items: center;
+}
+
+.contactIcon {
+  margin-right: 8px;
+  font-size: 1.2em; // Aumenta um pouco o tamanho do ícone
+  color: $color-green-primary; // Cor do ícone de contato
+}
+
+.socialList a {
+  display: flex;
+  align-items: center;
+}
+
+.socialIcon {
+  margin-right: 8px;
+  font-size: 1.1em;
+  color: $color-white; // Cor branca do ícone social
+}
+/* --- MEDIA QUERIES --- */
+
+// Tablet e Celulares (Max 768px)
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 0;
+  }
+  
+  .container {
+    flex-direction: column;
+    padding: 0 30px;
+    gap: 30px;
+  }
+
+  .col, .logoCol {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .heading {
+    margin-top: 5px;
+  }
+  
+  .copyright {
+    margin-top: 20px;
+  }
+}
